@@ -62,6 +62,12 @@ azwol-agent run --sample order
 
 빌드 결과는 `azwol-agent-0.7.0.tgz`입니다. 설치하려는 환경에도 Node.js 20 이상이 필요합니다. 테스트와 빌드에는 외부 패키지 다운로드, 계정 또는 API 키가 필요하지 않습니다. Windows 데스크톱 앱의 조직 등록 화면과 중앙 태스크 배정은 기업용 설치판에서 제공합니다.
 
+## AZOWL AgentOps
+
+![AZOWL AgentOps — Shared controls. Traceable tasks. Provided by BlueTeamK.](docs/assets/agentops-shared-controls.webp)
+
+조직 환경에서는 AZOWL AgentOps가 업무를 담당 에이전트에 배정합니다. 운영자는 같은 태스크 ID로 실행 권한, 담당자, 결과와 근거를 함께 확인합니다. [AZOWL AgentOps 문서](https://blueteamk.com/docs/agentops/)
+
 ## 라이선스
 
 이 저장소의 독립 CLI와 내장 로컬 코어는 [Apache License 2.0](LICENSE)으로 배포합니다. 데스크톱에서 가져온 코드의 저작권과 변경 내역은 [데스크톱 원본 고지](licenses/desktop/NOTICE)와 [코어 고지](local-core/NOTICE)에 있습니다.
