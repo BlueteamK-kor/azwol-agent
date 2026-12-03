@@ -1,4 +1,4 @@
-![AZOWL Agent by BlueTeamK. The blue owl runs a local task with explicit tool permissions.](https://raw.githubusercontent.com/BlueteamK-kor/azwol-agent/main/docs/assets/azowl-agent.png)
+![AZOWL Agent by BlueTeamK. Local tools. Explicit permissions.](https://raw.githubusercontent.com/BlueteamK-kor/azwol-agent/main/docs/assets/azowl-agent.png?v=2)
 
 # AZOWL Agent
 
