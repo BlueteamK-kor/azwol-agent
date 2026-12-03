@@ -1,4 +1,4 @@
-![AZOWL Agent by BlueTeamK. Local tools. Explicit permissions.](https://raw.githubusercontent.com/BlueteamK-kor/azwol-agent/main/docs/assets/azowl-agent.png?v=2)
+![AZOWL Agent by BlueTeamK. Local tools. Explicit permissions.](https://raw.githubusercontent.com/BlueteamK-kor/azwol-agent/8b89ed46e9a5e28283da76a6c1acb57217629d5d/docs/assets/azowl-agent.png)
 
 # AZOWL Agent
 
